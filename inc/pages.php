@@ -315,7 +315,7 @@ function tebasuci_offers_data() {
 			'badge'      => __( 'Festive 2026', 'tebasuci' ),
 			'title'      => __( 'Christmas Set Dinner', 'tebasuci' ),
 			'text'       => __( 'Celebrate Christmas at D’Gadon Cafe with a three-course festive dinner framed by open rice-field views — finished with a complimentary mocktail to toast the season.', 'tebasuci' ),
-			'photo'      => 'cafe-2',
+			'photo'      => 'xmas',
 			'meta'       => __( 'Christmas 2026 · D’Gadon Cafe', 'tebasuci' ),
 			'price'      => __( 'IDR 535,000', 'tebasuci' ),
 			'price_unit' => __( 'per guest', 'tebasuci' ),

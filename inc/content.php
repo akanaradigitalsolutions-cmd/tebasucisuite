@@ -55,6 +55,12 @@ function tebasuci_bundled_images() {
 			'height'   => 960,
 			'variants' => array( 640, 1024 ),
 		),
+		'xmas'       => array(
+			'file'     => 'tebasuci-xmas-welcome',
+			'width'    => 1440,
+			'height'   => 959,
+			'variants' => array( 640, 1024 ),
+		),
 		'experience' => array(
 			'file'     => 'tebasuci-experience',
 			'width'    => 1600,
