@@ -3202,6 +3202,206 @@ a.page-numbers:hover,
 	color: var(--color-forest);
 }
 
+/* Special Offer — featured festive menu --------------------------------- */
+
+.offer-feature {
+	display: grid;
+	grid-template-columns: 0.82fr 1.18fr;
+	align-items: stretch;
+	margin-bottom: clamp(2.5rem, 6vw, 4rem);
+	background: var(--color-cream);
+	border: 1px solid var(--color-border);
+	border-top: 3px solid var(--color-forest);
+	overflow: hidden;
+}
+
+.offer-feature-media {
+	position: relative;
+	min-height: 340px;
+}
+
+.offer-feature-media img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.offer-feature-badge {
+	position: absolute;
+	top: 1rem;
+	left: 1rem;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.45em;
+	padding: 0.4rem 0.9rem;
+	background: var(--color-forest);
+	color: var(--color-parchment);
+	font-family: var(--font-body);
+	font-size: 0.66rem;
+	font-weight: 600;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+}
+
+.offer-feature-badge::before {
+	content: "✦";
+	color: #d8b25a;
+	font-size: 0.85em;
+}
+
+.offer-feature-body {
+	padding: clamp(1.8rem, 4vw, 3rem);
+}
+
+.offer-feature-title {
+	margin-top: 0.5rem;
+	font-family: var(--font-display);
+	font-weight: 400;
+	font-size: clamp(2rem, 3.4vw, 2.9rem);
+	line-height: 1.05;
+	color: var(--color-forest);
+}
+
+.offer-feature-text {
+	max-width: 54ch;
+	margin-top: 0.9rem;
+	color: var(--color-muted);
+	font-size: 0.92rem;
+	line-height: 1.85;
+}
+
+.offer-menu {
+	display: grid;
+	gap: 1.6rem;
+	margin-top: 2.1rem;
+}
+
+.offer-course-head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 1rem;
+	padding-bottom: 0.5rem;
+	border-bottom: 1px solid var(--color-border);
+}
+
+.offer-course-name {
+	font-family: var(--font-body);
+	font-size: 0.7rem;
+	font-weight: 600;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	color: var(--color-olive);
+}
+
+.offer-course-note {
+	font-family: var(--font-body);
+	font-size: 0.68rem;
+	font-style: italic;
+	letter-spacing: 0.03em;
+	color: var(--color-moss);
+}
+
+.offer-dishes {
+	display: grid;
+	gap: 0.9rem;
+	margin-top: 0.9rem;
+}
+
+.offer-dishes li {
+	display: grid;
+	gap: 0.15rem;
+}
+
+.offer-dish-name {
+	font-family: var(--font-display);
+	font-size: 1.15rem;
+	color: var(--color-forest);
+}
+
+.offer-dish-detail {
+	color: var(--color-muted);
+	font-size: 0.82rem;
+	line-height: 1.6;
+}
+
+.offer-feature-footer {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.8rem 1.6rem;
+	margin-top: 2.2rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--color-border);
+}
+
+.offer-feature-price {
+	display: flex;
+	align-items: baseline;
+	gap: 0.5rem;
+}
+
+.offer-feature-price .offer-card-price {
+	line-height: 1;
+}
+
+.offer-price-unit {
+	color: var(--color-moss);
+	font-size: 0.8rem;
+}
+
+.offer-perk {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4em;
+	padding: 0.35rem 0.85rem;
+	background: rgba(38, 49, 35, 0.06);
+	border: 1px solid var(--color-border);
+	border-radius: 999px;
+	color: var(--color-forest);
+	font-size: 0.74rem;
+	letter-spacing: 0.02em;
+}
+
+.offer-perk::before {
+	content: "✦";
+	color: #c79a3c;
+	font-size: 0.85em;
+}
+
+.offer-feature-cta {
+	margin-left: auto;
+	min-height: 45px;
+	padding-inline: 1.5rem;
+	background: var(--color-forest);
+	color: var(--color-parchment);
+	font-size: 0.75rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.offer-feature-cta:hover {
+	background: var(--color-olive);
+	color: var(--color-forest);
+}
+
+@media (max-width: 760px) {
+	.offer-feature {
+		grid-template-columns: 1fr;
+	}
+
+	.offer-feature-media {
+		min-height: 0;
+		aspect-ratio: 1.5;
+	}
+
+	.offer-feature-cta {
+		margin-left: 0;
+		width: 100%;
+	}
+}
+
 /* Responsive ------------------------------------------------------------ */
 
 @media (max-width: 1080px) {

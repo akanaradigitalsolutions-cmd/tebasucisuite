@@ -311,6 +311,57 @@ function tebasuci_offers_data() {
 
 	return array(
 		array(
+			'featured'   => true,
+			'badge'      => __( 'Festive 2026', 'tebasuci' ),
+			'title'      => __( 'Christmas Set Dinner', 'tebasuci' ),
+			'text'       => __( 'Celebrate Christmas at D’Gadon Cafe with a three-course festive dinner framed by open rice-field views — finished with a complimentary mocktail to toast the season.', 'tebasuci' ),
+			'photo'      => 'cafe-2',
+			'meta'       => __( 'Christmas 2026 · D’Gadon Cafe', 'tebasuci' ),
+			'price'      => __( 'IDR 535,000', 'tebasuci' ),
+			'price_unit' => __( 'per guest', 'tebasuci' ),
+			'perk'       => __( 'Complimentary festive mocktail', 'tebasuci' ),
+			'menu'       => array(
+				array(
+					'course' => __( 'To start', 'tebasuci' ),
+					'items'  => array(
+						array(
+							'name'   => __( 'Prawn Salad', 'tebasuci' ),
+							'detail' => __( 'Marinated prawn, mixed greens, citrus dressing, strawberry, micro greens & edible flower', 'tebasuci' ),
+						),
+					),
+				),
+				array(
+					'course' => __( 'Main course', 'tebasuci' ),
+					'note'   => __( 'Choose one', 'tebasuci' ),
+					'items'  => array(
+						array(
+							'name'   => __( 'Chicken Roulade', 'tebasuci' ),
+							'detail' => __( 'Pan-fried chicken roulade, pumpkin purée, baby vegetables, red wine sauce, micro greens & edible flower', 'tebasuci' ),
+						),
+						array(
+							'name'   => __( 'Pan-Fried Salmon', 'tebasuci' ),
+							'detail' => __( 'Pan-fried salmon, creamy mashed potato, baby vegetables, edamame purée, orange beurre blanc, micro greens & edible flower', 'tebasuci' ),
+						),
+						array(
+							'name'   => __( 'Grilled Beef Tenderloin', 'tebasuci' ),
+							'detail' => __( 'Marinated grilled beef tenderloin, creamy mashed potato, baby vegetables, mixed greens, red wine sauce, micro greens & edible flower', 'tebasuci' ),
+						),
+					),
+				),
+				array(
+					'course' => __( 'To finish', 'tebasuci' ),
+					'items'  => array(
+						array(
+							'name'   => __( 'Christmas Pudding', 'tebasuci' ),
+							'detail' => __( 'Milk pudding, diced fruits, passion-fruit emulsion, strawberry gel & edible flower', 'tebasuci' ),
+						),
+					),
+				),
+			),
+			'label'      => __( 'Reserve for Christmas', 'tebasuci' ),
+			'url'        => 'https://wa.me/6282129705341?text=' . rawurlencode( __( 'Hi Teba Suci, I would like to reserve the Christmas Set Dinner.', 'tebasuci' ) ),
+		),
+		array(
 			'title'    => __( 'Nyepi Package 2027', 'tebasuci' ),
 			'text'     => __( 'Experience the tranquillity of Nyepi with a serene stay in our One-Bedroom Suite — Rice Field View, designed for relaxation and a connection with nature.', 'tebasuci' ),
 			'photo'    => 'gallery-08',
