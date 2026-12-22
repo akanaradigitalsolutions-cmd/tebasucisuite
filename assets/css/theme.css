@@ -3202,79 +3202,25 @@ a.page-numbers:hover,
 	color: var(--color-forest);
 }
 
-/* Special Offer — featured festive menu --------------------------------- */
+/* Special Offer — set-menu card (matches the standard offer layout) ------ */
 
-.offer-feature {
-	margin-bottom: clamp(2.5rem, 6vw, 4rem);
-	background: var(--color-cream);
-	border: 1px solid var(--color-border);
-	border-top: 3px solid var(--color-forest);
-	overflow: hidden;
+/* The Christmas menu is long, so let its photo fill the column height
+   instead of sitting at a fixed ratio like the shorter cards. */
+.offer-card--menu .offer-card-media {
+	align-self: stretch;
 }
 
-.offer-feature-media {
-	position: relative;
-	aspect-ratio: 2.1;
-}
-
-.offer-feature-media img {
-	display: block;
-	width: 100%;
+.offer-card--menu .offer-card-media img {
 	height: 100%;
-	object-fit: cover;
+	aspect-ratio: auto;
 	object-position: center 42%;
-}
-
-.offer-feature-badge {
-	position: absolute;
-	top: 1rem;
-	left: 1rem;
-	display: inline-flex;
-	align-items: center;
-	gap: 0.45em;
-	padding: 0.4rem 0.9rem;
-	background: var(--color-forest);
-	color: var(--color-parchment);
-	font-family: var(--font-body);
-	font-size: 0.66rem;
-	font-weight: 600;
-	letter-spacing: 0.16em;
-	text-transform: uppercase;
-}
-
-.offer-feature-badge::before {
-	content: "✦";
-	color: #d8b25a;
-	font-size: 0.85em;
-}
-
-.offer-feature-body {
-	max-width: 900px;
-	margin: 0 auto;
-	padding: clamp(1.8rem, 4vw, 3rem);
-}
-
-.offer-feature-title {
-	margin-top: 0.5rem;
-	font-family: var(--font-display);
-	font-weight: 400;
-	font-size: clamp(2rem, 3.4vw, 2.9rem);
-	line-height: 1.05;
-	color: var(--color-forest);
-}
-
-.offer-feature-text {
-	max-width: 54ch;
-	margin-top: 0.9rem;
-	color: var(--color-muted);
-	font-size: 0.92rem;
-	line-height: 1.85;
 }
 
 .offer-menu {
 	display: grid;
-	gap: 1.6rem;
-	margin-top: 2.1rem;
+	gap: 1.5rem;
+	max-width: 52ch;
+	margin-top: 1.4rem;
 }
 
 .offer-course-head {
@@ -3305,8 +3251,8 @@ a.page-numbers:hover,
 
 .offer-dishes {
 	display: grid;
-	gap: 0.9rem;
-	margin-top: 0.9rem;
+	gap: 0.85rem;
+	margin-top: 0.85rem;
 }
 
 .offer-dishes li {
@@ -3316,7 +3262,7 @@ a.page-numbers:hover,
 
 .offer-dish-name {
 	font-family: var(--font-display);
-	font-size: 1.15rem;
+	font-size: 1.1rem;
 	color: var(--color-forest);
 }
 
@@ -3326,24 +3272,10 @@ a.page-numbers:hover,
 	line-height: 1.6;
 }
 
-.offer-feature-footer {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-	gap: 0.8rem 1.6rem;
-	margin-top: 2.2rem;
-	padding-top: 1.5rem;
-	border-top: 1px solid var(--color-border);
-}
-
-.offer-feature-price {
-	display: flex;
+.offer-price-wrap {
+	display: inline-flex;
 	align-items: baseline;
-	gap: 0.5rem;
-}
-
-.offer-feature-price .offer-card-price {
-	line-height: 1;
+	gap: 0.4rem;
 }
 
 .offer-price-unit {
@@ -3351,49 +3283,12 @@ a.page-numbers:hover,
 	font-size: 0.8rem;
 }
 
-.offer-perk {
-	display: inline-flex;
-	align-items: center;
-	gap: 0.4em;
-	padding: 0.35rem 0.85rem;
-	background: rgba(38, 49, 35, 0.06);
-	border: 1px solid var(--color-border);
-	border-radius: 999px;
-	color: var(--color-forest);
-	font-size: 0.74rem;
-	letter-spacing: 0.02em;
-}
-
-.offer-perk::before {
-	content: "✦";
-	color: #c79a3c;
-	font-size: 0.85em;
-}
-
-.offer-feature-cta {
-	margin-left: auto;
-	min-height: 45px;
-	padding-inline: 1.5rem;
-	background: var(--color-forest);
-	color: var(--color-parchment);
-	font-size: 0.75rem;
-	letter-spacing: 0.08em;
-	text-transform: uppercase;
-}
-
-.offer-feature-cta:hover {
-	background: var(--color-olive);
-	color: var(--color-forest);
-}
-
+/* When the menu card stacks, give its photo a fixed landscape ratio
+   instead of the column-fill height used on desktop. */
 @media (max-width: 760px) {
-	.offer-feature-media {
-		aspect-ratio: 1.4;
-	}
-
-	.offer-feature-cta {
-		margin-left: 0;
-		width: 100%;
+	.offer-card--menu .offer-card-media img {
+		height: auto;
+		aspect-ratio: 1.5;
 	}
 }
 
